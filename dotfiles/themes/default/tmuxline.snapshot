@@ -40,11 +40,11 @@ set-window-option -g clock-mode-colour colour64 #green
 set -g status-justify "left"
 set -g status "on"
 set -g status-left-style "none"
-set -g message-command-style "fg=colour144,bg=colour237"
+set -g message-command-style "fg=colour144,bg=colour237,fill=colour237"
 set -g status-right-style "none"
 set -g pane-active-border-style "fg=colour70"
 set -g status-style "none,bg=colour234"
-set -g message-style "fg=colour144,bg=colour237"
+set -g message-style "fg=colour144,bg=colour237,fill=colour237"
 set -g pane-border-style "fg=colour237"
 set -g status-right-length "100"
 set -g status-left-length "100"
@@ -65,4 +65,3 @@ set -g @prefix_highlight_sync_mode_attr 'fg=green'
 setw -g window-status-format "#[fg=colour70,bg=colour234] #I #[fg=colour70,bg=colour234] #W "
 setw -g window-status-current-format "#[fg=colour234,bg=colour237,nobold,nounderscore,noitalics]#[fg=colour144,bg=colour237] #I #[fg=colour144,bg=colour237] #W #[fg=colour237,bg=colour234,nobold,nounderscore,noitalics]"
 set -g mouse on 
-set -g message-format '#[fill=colour237,#{?#{command_prompt},#{E:message-command-style},#{E:message-style}}]#{message}'
