@@ -38,7 +38,7 @@ else
 fi
 
 # Attach to the session
-tmux switch -t "$SESSION_NAME"
+tmux switch-client -t "$SESSION_NAME"
 
 unset SESSION_NAME
 unset ROOT_DIR
