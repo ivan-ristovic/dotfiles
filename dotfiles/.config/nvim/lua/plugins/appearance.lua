@@ -22,10 +22,8 @@ return {
       -- Disable nvim-tree background color
       disable_nvimtree_bg = true,
 
-      -- Override colors (see ./lua/vscode/colors.lua)
-      color_overrides = {
-          vscBack = '#161616',
-      },
+      -- Color overrides go to theme-specific config
+      color_overrides = E.color_overrides
 
       -- Override highlight groups (see ./lua/vscode/theme.lua)
       -- group_overrides = {
