@@ -77,6 +77,7 @@ return {
         'marksman',                         -- markdown lsp
         'omnisharp',                        -- csharp lsp
         'pyright',                          -- python static type checker 
+        'rust_analyzer',                    -- rust lsp
         'texlab',                           -- latex lsp
         'yamlls',                           -- yml/yaml linter 
       }
