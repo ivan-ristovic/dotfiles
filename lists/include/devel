@@ -1,5 +1,8 @@
 ### Development tools ###
 
+## Tree-Sitter CLI for IDEs
+tree-sitter-cli
+
 ## Hex viewer
 hexyl
 
