@@ -299,6 +299,7 @@ class GenericCpufreqBackend(CpuBackend):
         self.driver = driver
 
     def profile(self, profile: Profile):
+        print("TODO")
         print(f"[{self.name}:{self.driver}] profile set to: {profile.value}")
 
     def set_boost(self, enabled):
