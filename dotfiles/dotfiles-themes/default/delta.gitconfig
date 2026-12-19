@@ -13,7 +13,7 @@
     line-numbers = true
     ; side-by-side = true
 
-    syntax-theme = Visual Studio Dark+
+    syntax-theme = vsdark
     whitespace-error-style = 22 reverse
 
     plus-style = syntax "#002C00"
