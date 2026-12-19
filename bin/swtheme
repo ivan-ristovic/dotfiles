@@ -7,7 +7,7 @@
 
 
 SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
-THEMES_DIR="$SCRIPT_DIR/../dotfiles/themes/"
+THEMES_DIR="$SCRIPT_DIR/../dotfiles/dotfiles-themes/"
 
 if [ ! -d "$THEMES_DIR" ]; then
     echo "fatal: dotfiles/themes directory is not present"

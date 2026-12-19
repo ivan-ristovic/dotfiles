@@ -1,1 +1,1 @@
-../../../../themes/current/vim.lua
+../../../../dotfiles-themes/current/vim.lua

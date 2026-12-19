@@ -1,1 +1,1 @@
-themes/current/p10k.zsh
+dotfiles-themes/current/p10k.zsh
