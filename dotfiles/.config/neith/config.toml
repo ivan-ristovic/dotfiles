@@ -2,6 +2,9 @@
 command = "nvim"
 return_behavior = "exit"
 
+[ui]
+background = '#161616'
+
 [[libraries]]
 path = "~/work/neith-lib/"
 alias = "neith-lib"
